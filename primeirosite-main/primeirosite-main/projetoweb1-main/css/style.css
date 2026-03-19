@@ -1,0 +1,230 @@
+:root {
+    --corAzulRoyal: #0057FF;
+    --corVerde: #1ED760;
+    --corBranco: #FFFFFF;
+    --corCinza: #2E2E2E;
+    --corAmarelo: #fbff00;
+}
+
+* {
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+/* LOGOS */
+#logo { width: 70px; }
+#treinador { width: 350px; }
+
+/* INTERFACE PADRÃO */
+.interface {
+    padding: 0 4%;
+    margin: 0 auto;
+}
+
+/* BOTÕES */
+button {
+    background-color: transparent;
+    border: 2px solid var(--corBranco);
+    border-radius: 8px;
+    color: var(--corBranco);
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: .5s;
+}
+
+button:hover { background-color: var(--corCinza); }
+
+/* CABEÇALHO */
+header {
+    background-color: var(--corAzulRoyal);
+    padding: 2px 0;
+}
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.menu-desktop {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+header nav.menu-desktop ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 65px;
+    align-items: center;
+}
+header nav.menu-desktop a {
+    color: var(--corBranco);
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: .5s;
+}
+header nav.menu-desktop a:hover {
+    color: var(--corCinza);
+}
+
+/* HERO */
+section.hero {
+    background: linear-gradient(to left, var(--corVerde) 70%, var(--corAmarelo) 30%);
+}
+
+.hero > .interface {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+}
+
+.hero .img-hero { line-height: 0; }
+.hero .txt-hero h1 {
+    font-size: 3rem;
+    color: #FFFFFF;
+    font-weight: 300;
+}
+
+.hero .txt-hero h1 span {
+    color: var(--corAmarelo);
+    display: block;
+    font-weight: 800;
+    font-size: 4rem;
+}
+.hero .txt-hero p {
+    color: #FFFFFF;
+    line-height: 1.6;
+    margin: 24px 0;
+}
+
+/* COMO FUNCIONA */
+#como-funciona {
+    background: linear-gradient(to right, var(--corVerde) 65%, var(--corAmarelo) 35%);
+    padding: 80px 0;
+}
+
+#como-funciona .interface {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#como-funciona .img-hero img {
+    width: 350px;
+}
+
+#como-funciona .txt-hero h1 span {
+    color: var(--corAmarelo);
+    display: block;
+    font-weight: 800;
+    font-size: 4rem;
+}
+#como-funciona .txt-hero h1 {
+    font-size: 8.2rem;
+    color: var(--corBranco);
+    font-weight: 300;
+    font-size: 2.8rem;
+    font-weight: 800;
+    display: block;
+    margin-top: 8px;
+}
+
+#como-funciona .txt-hero p {
+    font-size: 0.95rem;
+    color: var(--corBranco);
+    line-height: 1.6;
+    margin: 16px 0;
+    max-width: 700px;
+    text-align: justify;
+}
+
+/* CAPTAÇÃO */
+section.captacao {
+    position: relative;
+    background-color: var(--corAzulRoyal);
+    padding: 120px 0;
+}
+.captacao .overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+.captacao .interface {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+}
+.box-captacao {
+    background: rgba(255,255,255,0.9);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 700px;
+    text-align: center;
+}
+.box-captacao h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+.box-captacao p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* FORMULÁRIO */
+section.formulario {
+    padding: 80px 0;
+    background-color: var(--corVerde);
+    text-align: center;
+}
+.formulario h2 {
+    color: var(--corCinza);
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+.form-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.form-container iframe {
+    width: 100%;
+    height: 700px;
+    border: none;
+}
+
+.btn-acess {
+    position: fixed;
+    top: 90px;
+    right: 8px;
+}
+
+.btn-acess button{
+    padding: 5px;
+    margin: 2px;
+    background-color: #333;
+}
+
+.btn-acess button:hover{
+    scale: 1.1;
+}
+
+/* RESPONSIVO SIMPLES */
+@media (max-width: 900px) {
+    .hero > .interface,
+    #como-funciona .interface {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+}
